@@ -59,7 +59,7 @@ give a fairer picture.
 
 https://github.com/bimalkpanigrahi/adult-income-prediction
 
-**Live Streamlit app:** https://2025ac05051-census-income-classifier-v1.streamlit.app/
+**Live Streamlit app:** https://2025ac05051-adult-income-prediction-final.streamlit.app/
 
 ## d. Models used
 
